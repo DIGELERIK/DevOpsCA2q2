@@ -1,7 +1,7 @@
 name: Bash CI/CD
 on:
   push:
-    branches: [ main ]
+    branches: [ BASH-CL ]
     paths: [ '**.sh' ]
 permissions:
   contents: read

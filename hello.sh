@@ -1,2 +1,2 @@
 #!/bin/bash
-echo " ca2 bash CI cloud from Pearse"
+echo " changed for branch ca2 bash CI cloud from Pearse"
